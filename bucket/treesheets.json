@@ -1,18 +1,18 @@
 {
-    "version": "2.24.7",
+    "version": "2.24.9",
     "description": "A free form data organizer and a replacement for spreadsheets, mind mappers, outliners, PIMs, text editors and small databases.",
     "homepage": "https://strlen.com/treesheets",
     "license": "ZLIB",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/aardappel/treesheets/releases/download/v2.24.7/TreeSheets-2.24.7-winx64.zip",
-            "hash": "1d58dc1e4fe02ba6ba47aadafa5042ff66b423593542fb65db87dc1e7106fbdd",
-            "extract_dir": "TreeSheets-2.24.7-winx64"
+            "url": "https://github.com/aardappel/treesheets/releases/download/v2.24.9/TreeSheets-2.24.9-winx64.zip",
+            "hash": "7c8fe8effb5475dbd10e7c0015f836161cd98ffb8fa3b4d2e526a9ef62bd8efe",
+            "extract_dir": "TreeSheets-2.24.9-winx64"
         },
         "arm64": {
-            "url": "https://github.com/aardappel/treesheets/releases/download/v2.24.7/TreeSheets-2.24.7-winarm64.zip",
-            "hash": "cd8931b000d941022a57176335c2601e6359b58c4e88b861c7a36a37f8305b49",
-            "extract_dir": "TreeSheets-2.24.7-winarm64"
+            "url": "https://github.com/aardappel/treesheets/releases/download/v2.24.9/TreeSheets-2.24.9-winarm64.zip",
+            "hash": "11afde2d352afab26f62a9cc1965c9495e0e92502745f2337aacb99093a3ff2c",
+            "extract_dir": "TreeSheets-2.24.9-winarm64"
         }
     },
     "pre_install": [
