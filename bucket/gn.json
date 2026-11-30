@@ -1,5 +1,5 @@
 {
-    "version": "413xBo",
+    "version": "sfthdu",
     "description": "GN is a meta-build system that generates build files for Ninja.",
     "homepage": "https://gn.googlesource.com/gn",
     "license": "BSD-3-Clause",
@@ -9,8 +9,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://chrome-infra-packages.appspot.com/dl/gn/gn/windows-amd64/+/413xBoF5B5zI24xF7B-uX5FWOztnVJVsiZ10-SJ32u8C#/gn-windows-amd64.zip",
-            "hash": "e35df1068179079cc8db8c45ec1fae5f91563b3b6754956c899d74f92277daef"
+            "url": "https://chrome-infra-packages.appspot.com/dl/gn/gn/windows-amd64/+/sfthduKKuaOfjgX2r5RtwwiSynUF6QOOOXHx6W03MTEC#/gn-windows-amd64.zip",
+            "hash": "b1fb6176e28ab9a39f8e05f6af946dc30892ca7505e9038e3971f1e96d373131"
         }
     },
     "bin": "gn.exe",
