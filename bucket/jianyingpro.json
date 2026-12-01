@@ -2,10 +2,10 @@
     "homepage": "https://www.capcut.cn/",
     "description": "Video editing application produced by ByteDance",
     "license": "Proprietary",
-    "version": "11.9.2.14929",
-    "url": "https://lf3-package.vlabstatic.com/obj/faceu-packages/Jianying_11_9_2_14929_jianyingpro_0_creatortool.exe#/jianyingpro.7z",
-    "hash": "md5:705cae8b4df3f6398aa975469949f867",
-    "extract_dir": "JYPacket/11.9.2.14929",
+    "version": "11.9.3.14945",
+    "url": "https://lf3-package.vlabstatic.com/obj/faceu-packages/Jianying_11_9_3_14945_jianyingpro_0_creatortool.exe#/jianyingpro.7z",
+    "hash": "md5:e5f75969ffe95a19f548c742ba9d6b1c",
+    "extract_dir": "JYPacket/11.9.3.14945",
     "shortcuts": [
         [
             "JianyingPro.exe",
