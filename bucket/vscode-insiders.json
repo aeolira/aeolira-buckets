@@ -1,5 +1,5 @@
 {
-    "version": "1.149.0-1796102392033",
+    "version": "1.149.0-1796028541995",
     "description": "Visual Studio Code is a lightweight but powerful source code editor (Insiders, Portable Edition).",
     "homepage": "https://code.visualstudio.com/insiders",
     "license": {
@@ -14,12 +14,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/b834d498355a43174b6926582833f26044f5a443/VSCode-win32-x64-1.149.0-insider.zip",
-            "hash": "02d15713a4ffac4f69510acdfe95ac99f9ba2225e722a3c4810ceb73c4cbf727"
+            "url": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/ece165ef0878f6e663a4dd0f1ef99fd318f64443/VSCode-win32-x64-1.149.0-insider.zip",
+            "hash": "c690d92ce141b5e9145316ebd7a53686cba5c5a927bd2e1cb78ea7c931cdef9f"
         },
         "arm64": {
-            "url": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/b834d498355a43174b6926582833f26044f5a443/VSCode-win32-arm64-1.149.0-insider.zip",
-            "hash": "20bc5666fa03d6ba7c79e3a47f311239381f80c7b37a8f87732620886c0637c4"
+            "url": "https://vscode.download.prss.microsoft.com/dbazure/download/insider/ece165ef0878f6e663a4dd0f1ef99fd318f64443/VSCode-win32-arm64-1.149.0-insider.zip",
+            "hash": "5e9b27d7e91f372328a856505a46bb4feeab751becd81a764fc75d83591a5a3a"
         }
     },
     "post_install": [
