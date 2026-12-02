@@ -1,12 +1,12 @@
 {
-    "version": "20261127-857-3ee4031",
+    "version": "20261202-858-0c06641",
     "description": "The practical and pragmatic code editor (rolling release).",
     "homepage": "https://pragtical.dev/",
     "license": "MIT",
     "architecture": {
         "64bit": {
             "url": "https://github.com/pragtical/pragtical/releases/download/rolling/pragtical-rolling-windows-x86_64.zip",
-            "hash": "920379d8cc6a01fe25b56ee88cfeed7ed8c52d222efa308b3a2b0858cdeeae28"
+            "hash": "e6ad5a8f7bc1f9e954f9aed0dfc43205296c03f68b7aaadf7431f6d2ff03a5a1"
         }
     },
     "extract_dir": "pragtical",
