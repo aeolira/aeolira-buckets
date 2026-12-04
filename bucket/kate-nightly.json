@@ -1,12 +1,12 @@
 {
-    "version": "13124",
+    "version": "13113",
     "description": "Multi-document editor",
     "homepage": "https://apps.kde.org/kate",
     "license": "LGPL-2.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://cdn.kde.org/ci-builds/utilities/kate/master/windows/kate-master-13124-windows-cl-msvc2022-x86_64.7z",
-            "hash": "113d254422163d5312305a526e07a8fd59192a5fc5b322b3901232cbce9f7529"
+            "url": "https://cdn.kde.org/ci-builds/utilities/kate/master/windows/kate-master-13113-windows-cl-msvc2022-x86_64.7z",
+            "hash": "d25cd765217171ebf49c3c5caf9ac958a055db8564abab05399cae514ef44f8a"
         }
     },
     "bin": [

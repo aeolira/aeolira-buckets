@@ -1,5 +1,5 @@
 {
-    "version": "0.32.0-36-g86b6bc55d",
+    "version": "0.32.0-35-g3260a04b6",
     "description": "An organizer for your porn. (Dev release channel)",
     "homepage": "https://stashapp.cc",
     "license": "AGPL-3.0-only",
@@ -7,7 +7,7 @@
         "ffmpeg": "ffmpeg"
     },
     "url": "https://github.com/stashapp/stash/releases/download/latest_develop/stash-win.exe",
-    "hash": "9f1ee6645ca584f05f21077a7a10f8db4b482bfb1e49377e91d0b66f330617fa",
+    "hash": "67e1b8ef26e1085647dce180aaf2df26306a6d28b22cd7121ec60fc9f4688d6f",
     "bin": [
         [
             "stash-win.exe",
