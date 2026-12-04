@@ -1,12 +1,12 @@
 {
-    "version": "0.6.75",
+    "version": "0.6.76",
     "description": "Browser extension and cross-platform desktop application for translation based on ChatGPT API.",
     "homepage": "https://github.com/nextai-translator/nextai-translator",
     "license": "AGPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nextai-translator/nextai-translator/releases/download/v0.6.75/NextAI.Translator_0.6.75_x64-setup.exe#/dl.7z",
-            "hash": "3bcd61aaa7fad0ddff0216fce47ac4bab7129d0f3ee93b4d7a0cab96851a6aa4"
+            "url": "https://github.com/nextai-translator/nextai-translator/releases/download/v0.6.76/NextAI.Translator_0.6.76_x64-setup.exe#/dl.7z",
+            "hash": "fc4bfb1c466ef9d7d0aa414c63ec3288c709bd0995618ef06c459e2ddadfdbf2"
         }
     },
     "post_install": "@('$PLUGINSDIR', '$TEMP', 'uninstall.exe') | ForEach-Object { Remove-Item \"$dir\\$_\" -Recurse -Force }",
