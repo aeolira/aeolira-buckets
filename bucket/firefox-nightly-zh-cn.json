@@ -1,16 +1,16 @@
 {
-    "version": "164.0a1.20261207095226",
+    "version": "164.0a1.20261207214853",
     "description": "Nightly builds of Firefox: the popular open source web browser.",
     "homepage": "https://www.mozilla.org/zh-CN/firefox/nightly/",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://archive.mozilla.org/pub/firefox/nightly/2026/12/2026-12-07-09-52-26-mozilla-central-l10n/firefox-164.0a1.zh-CN.win64.installer.exe#/firefox.7z",
-            "hash": "sha512:7d65c86efa5d4d1442cc2bc977e9bbc212ff252ca9482feccada5576bfc6c8a8c3d071f3920a356736fefe4c0a181acb76178faa9dc3f96ccf27fad7a0a26d53"
+            "url": "https://archive.mozilla.org/pub/firefox/nightly/2026/12/2026-12-07-21-48-53-mozilla-central-l10n/firefox-164.0a1.zh-CN.win64.installer.exe#/firefox.7z",
+            "hash": "sha512:bce187702011c5f6dc2429986207d09893ff1880568fc4b1702660eb5443de68a401110a9cff9b666a6a5a658b5c81b4b0a5f3a0d668a97ebfb2a0d017c12cea"
         },
         "32bit": {
-            "url": "https://archive.mozilla.org/pub/firefox/nightly/2026/12/2026-12-07-09-52-26-mozilla-central-l10n/firefox-164.0a1.zh-CN.win32.installer.exe#/firefox.7z",
-            "hash": "sha512:4eb12067f33910305fee0d26d97cf6829c27a0d4225c1e7440237374282a67799d0810a49b6fe570591c3f0f5c0f811440bf63e9eb71788178d8eaba099947e4"
+            "url": "https://archive.mozilla.org/pub/firefox/nightly/2026/12/2026-12-07-21-48-53-mozilla-central-l10n/firefox-164.0a1.zh-CN.win32.installer.exe#/firefox.7z",
+            "hash": "sha512:da0415dd6906c51612acf345a09c009fbab0a2d34c251436d5a552089d34b4702ae5bfeb60fe68c64727cfa1023c95a5d265f3a8841b1bdf8eebb2a4e5493f5e"
         }
     },
     "extract_dir": "core",
