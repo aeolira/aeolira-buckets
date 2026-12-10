@@ -1,5 +1,5 @@
 {
-    "version": "26.3.1-2026-12-06",
+    "version": "26.3.1-2026-12-09",
     "description": "Database tool for developers, SQL programmers, database administrators and analysts. (Early Access)",
     "homepage": "https://dbeaver.io",
     "license": "Apache-2.0",
@@ -13,11 +13,11 @@
     "architecture": {
         "64bit": {
             "url": "https://dbeaver.io/files/ea/dbeaver-ce-26.3.1-windows-x86_64.zip",
-            "hash": "170451397724b152227c7af8b3966c1e8570d76e07efda2296c87c14fbe4cdf4"
+            "hash": "f0dff7750aebb2370b64c1f097b5b426a12368b17c5f7b938e5ecad714f06f3e"
         },
         "arm64": {
             "url": "https://dbeaver.io/files/ea/dbeaver-ce-26.3.1-windows-aarch64.zip",
-            "hash": "6aa377e2079cd8333034aae729036c41e109fc71259e744aed24fe13d371fd6f"
+            "hash": "36176c6e02c44c0e8b0a24b547a52bb6fae4022819d497b69b03f1cb6efa076b"
         }
     },
     "extract_dir": "dbeaver",
