@@ -13,11 +13,11 @@
     "architecture": {
         "64bit": {
             "url": "https://dbeaver.io/files/ea/dbeaver-ce-26.3.1-windows-x86_64.zip",
-            "hash": "f0dff7750aebb2370b64c1f097b5b426a12368b17c5f7b938e5ecad714f06f3e"
+            "hash": "9bc88175fdb7e6292956f483c26d7c3b149dac2f9b8b616f1cf97d737745b1ae"
         },
         "arm64": {
             "url": "https://dbeaver.io/files/ea/dbeaver-ce-26.3.1-windows-aarch64.zip",
-            "hash": "36176c6e02c44c0e8b0a24b547a52bb6fae4022819d497b69b03f1cb6efa076b"
+            "hash": "c28ccfa4833f08b532f4c3adc03935144d49a78ed420914e2f7a935aa3daa634"
         }
     },
     "extract_dir": "dbeaver",
