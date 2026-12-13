@@ -1,5 +1,5 @@
 {
-    "version": "20261213-g3a3a265",
+    "version": "20261212-g1237cfd",
     "description": "Multi-cursor combinatoric modal editor (Latest Master Build).",
     "homepage": "https://ki-editor.org",
     "license": "MPL-2.0",
@@ -9,11 +9,11 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/ki-editor/ki-editor/releases/download/latest/ki-windows-x64.exe#/ki.exe",
-            "hash": "c9e0300eda00b5693d958d0d8b4fd83fcf59ea7ff8d99ec703f4f1d48f91ecf4"
+            "hash": "94725ad31bcef42828b7289d318439f45dde32c81bd974080986ee4b3528b222"
         },
         "arm64": {
             "url": "https://github.com/ki-editor/ki-editor/releases/download/latest/ki-windows-arm64.exe#/ki.exe",
-            "hash": "d91f0221a10fe411a363e2f7cf48cc102eb9b807f5f76366791161aaf138ee73"
+            "hash": "dd9782a25cca833575680635cefa465a70343ab1492e242af7335e272da2daf1"
         }
     },
     "bin": [
