@@ -1,5 +1,5 @@
 {
-    "version": "b13363",
+    "version": "b13361",
     "description": "Inference of LLaMA model in pure C/C++ (HIP/ROCm version for AMD GPUs)",
     "homepage": "https://github.com/ggml-org/llama.cpp",
     "license": "MIT",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13363/llama-b13363-bin-win-rocm-10.0-x64.zip",
-            "hash": "c0be03eae170817e6b5c39795450362241803599e8a2f487ae88c9fe24242213"
+            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13361/llama-b13361-bin-win-rocm-10.0-x64.zip",
+            "hash": "57aef4dc10ef38de35ea46ea75f47a2cb6a4b767293a3b18d3f1860f159bac23"
         }
     },
     "bin": [
