@@ -1,5 +1,5 @@
 {
-    "version": "9.2.1514",
+    "version": "9.2.1531",
     "description": "A highly configurable text editor for efficiently creating and changing any kind of text.",
     "homepage": "https://www.vim.org",
     "license": "Vim",
@@ -9,12 +9,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1514/gvim_9.2.1514_x64.zip",
-            "hash": "9e1212d5dd57be52baabdefb7dcd56dad53ece4ff61e3233c7c9f5587398eaeb"
+            "url": "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1531/gvim_9.2.1531_x64.zip",
+            "hash": "70b40e2a82d92cc93f95b90e44894431fefe242727fb1378cf0c1b0d5b501d03"
         },
         "32bit": {
-            "url": "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1514/gvim_9.2.1514_x86.zip",
-            "hash": "7a0b9e359a3cdff285aa1d04d944796bc1d88adc5f39f13de62436ca15723190"
+            "url": "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1531/gvim_9.2.1531_x86.zip",
+            "hash": "3776f0cdb82672f3615725e9d97deaa3e6c7b8a1c404e21412ac67c049b64e09"
         }
     },
     "extract_dir": "vim\\vim92",
