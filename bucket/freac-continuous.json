@@ -1,17 +1,17 @@
 {
-    "version": "49627278782",
+    "version": "50173222619",
     "description": "Audio converter and CD ripper with support for various popular formats and encoders",
     "homepage": "https://www.freac.org",
     "license": "GPL-2.0-only",
     "architecture": {
         "64bit": {
             "url": "https://github.com/enzo1982/freac/releases/download/continuous/freac-continuous-windows-x64.zip",
-            "hash": "6d3c49160af9639b6670dfea826f5d846f78bd54023c6ac0f9ef3c853781bc89",
+            "hash": "d6566ba2187ca6a10dc27b8e5313b8c0865f27e20f228f3b709e2570249894f8",
             "extract_dir": "freac-continuous-windows-x64"
         },
         "32bit": {
             "url": "https://github.com/enzo1982/freac/releases/download/continuous/freac-continuous-windows.zip",
-            "hash": "edd04ad85e65b3467103f4de6c219849eb6bc22817c76e2cd12c5542caf0dc8f",
+            "hash": "226b0326be0a390bb2a4ef96c3c95839459a843a2543478b86b5a529e0a141ed",
             "extract_dir": "freac-continuous-windows"
         }
     },
