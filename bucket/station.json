@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/getstation/desktop-app/releases/download/v4.1.0/Station-v4.1.0-win-x64.exe#/dl.7z",
-            "hash": "809c48cac5cc76b23ab2b027ebfed9e837d1f630cb4573a7555cd89fb6bae339",
+            "hash": "sha512:0201623764f6d38face215ad16b973705a56a48a84a376b8bd4313c2496cd5cebe4c490a2757d4a2a543596629d4c37e84ac16bde193a457d121d8057f8f954e",
             "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\" -Removal | Out-Null"
         },
         "arm64": {
