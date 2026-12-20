@@ -1,5 +1,5 @@
 {
-    "version": "0.126.0",
+    "version": "0.127.0",
     "description": "ML-powered manga translator, written in Rust.",
     "homepage": "https://koharu.rs/",
     "license": "GPL-3.0-only|Apache-2.0",
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mayocream/koharu/releases/download/0.126.0/koharu_0.126.0_x64-setup.exe#/dl.7z",
-            "hash": "3af895d71dd3431540455143a0b90ac0b9197db800712fe6a04306268924d903"
+            "url": "https://github.com/mayocream/koharu/releases/download/0.127.0/koharu_0.127.0_x64-setup.exe#/dl.7z",
+            "hash": "2d71e21f883e5a2da1cc37c4ffad0208c4fcd1db0d58d077f3cd9d1c85a3702c"
         }
     },
     "pre_install": [
