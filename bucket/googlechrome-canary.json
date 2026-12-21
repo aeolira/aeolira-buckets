@@ -16,8 +16,8 @@
             "hash": "8029e9f49a4538e3c20f01627ed3e02c204df2242acda161448836392943a71a"
         },
         "arm64": {
-            "url": "https://dl.google.com/release2/chrome/adihmjqygdwgfhkaoos7pqwkamxq_162.0.8229.0/162.0.8229.0_chrome_installer_uncompressed.exe#/dl.7z",
-            "hash": "bf1d913fb82090d03c498dba7db3b4817c1822ac56cd1c0210a062c8192f2df6"
+            "url": "https://dl.google.com/release2/chrome/lkoc7cido23qmtn5x6zdqk7twu_162.0.8228.0/162.0.8228.0_chrome_installer_uncompressed.exe#/dl.7z",
+            "hash": "a102ef910840fbd81f0973df049fb2965461bdeeff0e27566828ad989f49e84e"
         }
     },
     "extract_dir": "Chrome-bin",
