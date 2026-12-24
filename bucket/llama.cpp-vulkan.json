@@ -1,12 +1,12 @@
 {
-    "version": "b13681",
+    "version": "b13678",
     "description": "Inference of LLaMA model in pure C/C++ (Vulkan version)",
     "homepage": "https://github.com/ggml-org/llama.cpp",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13681/llama-b13681-bin-win-vulkan-x64.zip",
-            "hash": "72d6a5738ddfbd59f6682d13efef675646c78dc7bbb926c0a061e8a4b92b5351"
+            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13678/llama-b13678-bin-win-vulkan-x64.zip",
+            "hash": "4e82d3af94b8f50085916fd837c54f2e1b9f5d15a3aba3fceeaec718d0e2d6ae"
         }
     },
     "bin": [
