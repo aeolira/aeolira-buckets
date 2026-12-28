@@ -1,20 +1,20 @@
 {
-    "version": "20261227-d9c189c",
+    "version": "20261228-90d2ff9",
     "description": "DB Browser for SQLite (DB4S) project (nightly build)",
     "homepage": "https://github.com/sqlitebrowser/sqlitebrowser",
     "license": "MPL-2.0|GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sqlitebrowser/sqlitebrowser/releases/download/continuous/DB.Browser.for.SQLite-dev-d9c189c-win-x64.zip",
-            "hash": "aa47c1c5bf6d1b3b148579b1fcf3b936702efd6c7c2e9a1af26a494e8eb2550d"
+            "url": "https://github.com/sqlitebrowser/sqlitebrowser/releases/download/continuous/DB.Browser.for.SQLite-dev-90d2ff9-win-x64.zip",
+            "hash": "bf18638dd2a4fdba49dbc5971b17fd5d9b42e44f4a7e91686cb9671d258fc61b"
         },
         "32bit": {
-            "url": "https://github.com/sqlitebrowser/sqlitebrowser/releases/download/continuous/DB.Browser.for.SQLite-dev-d9c189c-win-x86.zip",
-            "hash": "cef81c7551220244caa035901a7a683f71e5b1b5dfacccff844748c5fb607a30"
+            "url": "https://github.com/sqlitebrowser/sqlitebrowser/releases/download/continuous/DB.Browser.for.SQLite-dev-90d2ff9-win-x86.zip",
+            "hash": "98880dbf1f5755feda3eb449cc7d46db7d8ccf4becb03d66a39f20b126ccf2c5"
         },
         "arm64": {
-            "url": "https://github.com/sqlitebrowser/sqlitebrowser/releases/download/continuous/DB.Browser.for.SQLite-dev-d9c189c-win-arm64.zip",
-            "hash": "b84c528f7bfa52a4b8e4bc0160dc77a498929f6acb56e6e1ecc32b9576f0a7f2"
+            "url": "https://github.com/sqlitebrowser/sqlitebrowser/releases/download/continuous/DB.Browser.for.SQLite-dev-90d2ff9-win-arm64.zip",
+            "hash": "492ec5b77c51102f114ddd56a751c096d449aef96a5deb0b5c9fb430e8d615c7"
         }
     },
     "bin": [
