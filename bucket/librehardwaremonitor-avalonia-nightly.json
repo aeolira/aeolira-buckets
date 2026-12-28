@@ -1,5 +1,5 @@
 {
-    "version": "52089524394",
+    "version": "52129912898",
     "description": "Libre Hardware Monitor is free software that can monitor the temperature sensors, fan speeds, voltages, load and clock speeds of your computer (Avalonia nightly version).",
     "homepage": "https://github.com/LibreHardwareMonitor/LibreHardwareMonitor",
     "license": "MPL-2.0",
@@ -8,16 +8,16 @@
     },
     "architecture": {
         "arm64": {
-            "url": "https://nightly.link/LibreHardwareMonitor/LibreHardwareMonitor/actions/runs/52089524394/LibreHardwareMonitor.Avalonia%20%28win-arm64%29.zip",
-            "hash": "6cc2b9d7c4b4c80b566bda4ff501ae8729a9eb22d5cd8373d59e083099b7ebe4"
+            "url": "https://nightly.link/LibreHardwareMonitor/LibreHardwareMonitor/actions/runs/52129912898/LibreHardwareMonitor.Avalonia%20%28win-arm64%29.zip",
+            "hash": "377ed124ff713c57ee76570d393a4a9418c7fe516f8c1eebc992fd7030609702"
         },
         "64bit": {
-            "url": "https://nightly.link/LibreHardwareMonitor/LibreHardwareMonitor/actions/runs/52089524394/LibreHardwareMonitor.Avalonia%20%28win-x64%29.zip",
-            "hash": "4a6cb50dd35eb5d9f5adbd634fa057d5aa49c68f70fde91f0c8ea884b44f9b10"
+            "url": "https://nightly.link/LibreHardwareMonitor/LibreHardwareMonitor/actions/runs/52129912898/LibreHardwareMonitor.Avalonia%20%28win-x64%29.zip",
+            "hash": "a53236d57cd32f83f160c8f98a543ac7afa966bbc7679fc82341a590bac4fa72"
         },
         "32bit": {
-            "url": "https://nightly.link/LibreHardwareMonitor/LibreHardwareMonitor/actions/runs/52089524394/LibreHardwareMonitor.Avalonia%20%28win-x86%29.zip",
-            "hash": "6eb291a03e92ceb8c4c33267c04dbee23b5c23135c8d5a4dc831b82d30cdebcc"
+            "url": "https://nightly.link/LibreHardwareMonitor/LibreHardwareMonitor/actions/runs/52129912898/LibreHardwareMonitor.Avalonia%20%28win-x86%29.zip",
+            "hash": "424034a5ee6bfb3e772f30bf14b5af10c8279cef69bd9a83e90d590ffe25d5d5"
         }
     },
     "pre_install": [

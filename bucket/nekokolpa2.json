@@ -9,7 +9,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/iebb/NekokoLPA2/releases/download/v3.0.0+615/ee.nekoko.nlpa2.windows-3.0.0-615-setup.exe",
-            "hash": "637d35cfab03bcdc2baadb14aeb689d68688264d6d6e6a916e0b405fc9e9910e"
+            "hash": "168e98f3e85468495903ac97c85866bedbb269e548dfa67c8af8a94ee288f321"
         }
     },
     "innosetup": true,

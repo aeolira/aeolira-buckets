@@ -1,16 +1,16 @@
 {
-    "version": "0.0.0-dev-1623",
+    "version": "0.0.0-dev-1621",
     "description": "The open source AI coding agent. (v2)",
     "homepage": "https://opencode.ai/v2",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://registry.npmjs.org/@opencode/cli-windows-x64/-/cli-windows-x64-0.0.0-dev-1623.tgz",
-            "hash": "sha512:7f7a0538973ab7db68d6bccceed5fb09ef885cb106dfdb657f44fdebe00d363aa3e532129f2f24eee871136db40cc276a07c308688719974e48a52a0cce47881"
+            "url": "https://registry.npmjs.org/@opencode/cli-windows-x64/-/cli-windows-x64-0.0.0-dev-1621.tgz",
+            "hash": "sha512:c82957d41aaa17d7c493bbc7ebe6b1856ae6b9a122c3da6676ae85ecf4ca02e2fd03547bb04af6712f2d45999be559f5ca00a5b50181e2c5b5a6cdf4cc6e1090"
         },
         "arm64": {
-            "url": "https://registry.npmjs.org/@opencode/cli-windows-arm64/-/cli-windows-arm64-0.0.0-dev-1623.tgz",
-            "hash": "sha512:147941033b72c97138577129c52de582a3c9de7e1b141656bbe42a30f97116e4f14782a8b2925baf11344de37307946ca08874ce743bde8cb62182b039bb0fdb"
+            "url": "https://registry.npmjs.org/@opencode/cli-windows-arm64/-/cli-windows-arm64-0.0.0-dev-1621.tgz",
+            "hash": "sha512:6d03da5cbdb0735ed759b1d5239551e59fa6fe946837f0375656333adff68df50376e6862ea5cc5a41ff26e1ba6917e94cc416e672f6e6342624bfbe7f628c0e"
         }
     },
     "extract_dir": "package\\bin",
