@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/rustdesk/rustdesk/releases/download/nightly/rustdesk-1.5.5-x86_64.exe#/RustDesk.exe",
-            "hash": "e19bb4d2fe4b7fe92293abbbd8b803b4c407bf5200d678c86b08e9704262cfa5"
+            "hash": "edda774886b756aed616e627ac6666a3d4c35bb7687270ceaac9980f6de9a84a"
         },
         "32bit": {
             "url": "https://github.com/rustdesk/rustdesk/releases/download/nightly/rustdesk-1.5.5-x86-sciter.exe#/RustDesk.exe",
