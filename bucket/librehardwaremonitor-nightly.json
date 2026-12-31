@@ -1,12 +1,12 @@
 {
-    "version": "52961243021",
+    "version": "52967735276",
     "description": "Libre Hardware Monitor is free software that can monitor the temperature sensors, fan speeds, voltages, load and clock speeds of your computer (nightly version).",
     "homepage": "https://github.com/LibreHardwareMonitor/LibreHardwareMonitor",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://nightly.link/LibreHardwareMonitor/LibreHardwareMonitor/actions/runs/52961243021/LibreHardwareMonitor.Windows.Forms.zip",
-            "hash": "9fa4b439dd2d12c41280bf50586b6b9d7faf721d88a9d6e53e73869da59ff067"
+            "url": "https://nightly.link/LibreHardwareMonitor/LibreHardwareMonitor/actions/runs/52967735276/LibreHardwareMonitor.Windows.Forms.zip",
+            "hash": "bb2abec9b255423974b9961593dbd852edde26a4b7ce55c4b9eb01ae77b9f51e"
         }
     },
     "pre_install": [
