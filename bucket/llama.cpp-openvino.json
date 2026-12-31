@@ -1,12 +1,12 @@
 {
-    "version": "b13815",
+    "version": "b13842",
     "description": "Inference of LLaMA model in pure C/C++ (OpenVINO version)",
     "homepage": "https://github.com/ggml-org/llama.cpp",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13815/llama-b13815-bin-win-openvino-2026.5.1-x64.zip",
-            "hash": "8c28a821fb8a68aa55339a196372db80acf3a847c6bc8307874b0469c0122e5c"
+            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13842/llama-b13842-bin-win-openvino-2026.5.1-x64.zip",
+            "hash": "78be26ab58affe55e490316b9bc418702fa23b1a8ad90e13f312ba9b95c83a01"
         }
     },
     "bin": [
