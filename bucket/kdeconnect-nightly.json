@@ -1,12 +1,12 @@
 {
-    "version": "7203",
+    "version": "7209",
     "description": "Communications and data transfer between devices over local networks",
     "homepage": "https://apps.kde.org/kdeconnect",
     "license": "LGPL-2.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://cdn.kde.org/ci-builds/network/kdeconnect-kde/master/windows/kdeconnect-kde-master-7203-windows-cl-msvc2026-x86_64.7z",
-            "hash": "1725f2e9ca5b8e86f8051f831239d050eedc3d3babf58d42e2592182530d40e3"
+            "url": "https://cdn.kde.org/ci-builds/network/kdeconnect-kde/master/windows/kdeconnect-kde-master-7209-windows-cl-msvc2026-x86_64.7z",
+            "hash": "8fc7dc20e7e7946187bf0931d34d94aeabf8997f0315a3baff0561774ef1ea92"
         }
     },
     "bin": [
