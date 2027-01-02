@@ -1,13 +1,13 @@
 {
-    "version": "4.1.148",
+    "version": "4.1.140",
     "description": "Electronics Design Automation (EDA) tool by jlc.com",
     "homepage": "https://pro.lceda.cn/",
     "license": "Proprietary",
     "innosetup": true,
     "architecture": {
         "64bit": {
-            "url": "https://image.lceda.cn/files/lceda-pro-windows-x64-4.1.148.exe",
-            "hash": "c23cf28db338972d165e76f04c49d19eeaa031bb32bb0f3646e502fe8a14d3fb"
+            "url": "https://image.lceda.cn/files/lceda-pro-windows-x64-4.1.140.exe",
+            "hash": "c9f5e861a01f90c64aa11966392acc1185dd8b11b4d4fde1feb82cd5c4e7b7ec"
         }
     },
     "shortcuts": [
