@@ -1,20 +1,20 @@
 {
-    "version": "0.6.0",
+    "version": "0.6.1",
     "description": "An extremely fast LaTeX formatter written in Rust.",
     "homepage": "https://github.com/WGUNDERWOOD/tex-fmt",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/WGUNDERWOOD/tex-fmt/releases/download/v0.6.0/tex-fmt-x86_64-windows.zip",
-            "hash": "9ce7b2e72d434551b7d098c13fa1a4ab66fe1a77fee9ce892fb64f583803be04"
+            "url": "https://github.com/WGUNDERWOOD/tex-fmt/releases/download/v0.6.1/tex-fmt-x86_64-windows.zip",
+            "hash": "c59cd9d6358a5265ebfaf7c964b3a28089d22c1bf0f1f377f8c225c866158e18"
         },
         "32bit": {
-            "url": "https://github.com/WGUNDERWOOD/tex-fmt/releases/download/v0.6.0/tex-fmt-i686-windows.zip",
-            "hash": "0c66fe63927affa32d8a25041e2d76b713162fe1bf522186536a7e48052246e1"
+            "url": "https://github.com/WGUNDERWOOD/tex-fmt/releases/download/v0.6.1/tex-fmt-i686-windows.zip",
+            "hash": "204b8c4b7be1bcf82da1cf94cf6c3eeceaf92eead5a921955997f001750636cd"
         },
         "arm64": {
-            "url": "https://github.com/WGUNDERWOOD/tex-fmt/releases/download/v0.6.0/tex-fmt-aarch64-windows.zip",
-            "hash": "2e14e764432cf8e08318d604b9d8decdd95f150daf9cd39ff5617bfa684ff113"
+            "url": "https://github.com/WGUNDERWOOD/tex-fmt/releases/download/v0.6.1/tex-fmt-aarch64-windows.zip",
+            "hash": "666be6b6228e3a37c57b2851ddc9d962cc9ba9ae4be3daa7ced805070b4bc0be"
         }
     },
     "bin": "tex-fmt.exe",

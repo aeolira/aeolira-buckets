@@ -1,12 +1,12 @@
 {
-    "version": "1.7.2",
+    "version": "1.7.3",
     "description": "A universal AI IDE account management tool.",
     "homepage": "https://github.com/jlcodes99/cockpit-tools",
     "license": "CC-BY-NC-SA-4.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jlcodes99/cockpit-tools/releases/download/v1.7.2/Cockpit.Tools_1.7.2_x64_en-US.msi",
-            "hash": "1a659a84cc0d2e3366cbe5971e3faa395d502e3faa41f3044d6f1f0cffdb77e9"
+            "url": "https://github.com/jlcodes99/cockpit-tools/releases/download/v1.7.3/Cockpit.Tools_1.7.3_x64_en-US.msi",
+            "hash": "3eedadbaa29bb5418ee0ffc9d7e9a82f42a6fc32598e25c4ad55b1613f2fb1c8"
         }
     },
     "extract_dir": "PFiles\\Cockpit Tools",

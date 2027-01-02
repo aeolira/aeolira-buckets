@@ -1,5 +1,5 @@
 {
-    "version": "3.8.0",
+    "version": "3.9.0",
     "description": "Share sensitive information securely with client-side encryption and self-destructing messages.",
     "homepage": "https://skysend.app",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Skyfay/SkySend/releases/download/v3.8.0/skysend-windows-x64.exe#/skysend.exe",
-            "hash": "d02b1001670fd2bb3a8a11fbedf6a02e3a3c7efcb360d05314b12fd488e631cc"
+            "url": "https://github.com/Skyfay/SkySend/releases/download/v3.9.0/skysend-windows-x64.exe#/skysend.exe",
+            "hash": "9009b851b21fec117cae009c47aa5fa99f8ff2bbba434e2e0a50fc502be10449"
         }
     },
     "bin": "skysend.exe",

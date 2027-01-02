@@ -1,12 +1,12 @@
 {
-    "version": "28.0.0.0",
+    "version": "30.0.0.0",
     "description": "Video thumbnails creator",
     "homepage": "http://www.suu-design.com/projects_vtm.html",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "http://www.suu-design.com/Files/VTM/3563398284/VideoThumbnailsMaker_64bit_Setup.zip",
-            "hash": "86c63d48a986005f1f280d7d03424b63cd775b3af93f5f79f228cd7c3371bd0c"
+            "url": "http://www.suu-design.com/Files/VTM/5066309611/VideoThumbnailsMaker_64bit_Setup.zip",
+            "hash": "e74661a1d0113dc08140bba1959006fd93332d71e907fc77f7f93fbdc652d46a"
         },
         "32bit": {
             "url": "http://www.suu-design.com/Files/VTM/3563398284/VideoThumbnailsMaker_32bit_Setup.zip",
